@@ -36,23 +36,15 @@ public:
      int i=1;
      int sumOdd=0;
      int sumEven=0;
-     int j=1;
 
-     while(j<=n)
-     {    
-        sumOdd += i;
-        i += 2;
-        j++;    
-     }
-    
-     i=2;
-     j=1;
-
-     while(j<=n)
-     {    
+     while(i<=n*2)
+     {
+       if(i%2==0)
         sumEven += i;
-        i += 2;
-        j++;    
+       else
+        sumOdd += i;
+
+       i++;    
      }
     
     return gcd(sumEven, sumOdd);
