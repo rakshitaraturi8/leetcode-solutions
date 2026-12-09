@@ -32,21 +32,7 @@ public:
    }
 
     int gcdOfOddEvenSums(int n) {
-        
-     int i=1;
-     int sumOdd=0;
-     int sumEven=0;
-
-     while(i<=n*2)
-     {
-       if(i%2==0)
-        sumEven += i;
-       else
-        sumOdd += i;
-
-       i++;    
-     }
-    
-    return gcd(sumEven, sumOdd);
+         
+    return gcd(n*n, n*(n+1));
     }
 };
